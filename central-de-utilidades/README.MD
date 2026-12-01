@@ -17,16 +17,10 @@ Aplicação Web desenvolvida na disciplina de **Programação Web I** (Curso Té
 
 ## Tecnologias Utilizadas
 
-* HTML5
-* CSS3
-* JavaScript
-* Git & GitHub
-
 ## Captura de Tela (Etapa 1)
 
-![Execução da Central de Utilidades no navegador](screenshot.png.png)
+![Execução da Central de Utilidades no navegador](screenshot.png)
 
 ## Esboço das Interfaces
 
-![Esboço do layout das quatro ferramentas](esboco.jpg)
-esboco.01.png.png
+![Esboço do layout das quatro ferramentas](esboco.png)
