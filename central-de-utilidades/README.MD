@@ -24,9 +24,9 @@ Aplicação Web desenvolvida na disciplina de **Programação Web I** (Curso Té
 
 ## Captura de Tela (Etapa 1)
 
-![Execução da Central de Utilidades no navegador](screenshot.png)
+![Execução da Central de Utilidades no navegador](screenshot.png.png)
 
 ## Esboço das Interfaces
 
 ![Esboço do layout das quatro ferramentas](esboco.jpg)
-esboço.01.png
+esboço.01.png.png
