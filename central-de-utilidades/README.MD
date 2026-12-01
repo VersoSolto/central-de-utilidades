@@ -23,4 +23,6 @@ Aplicação Web desenvolvida na disciplina de **Programação Web I** (Curso Té
 
 ## Esboço das Interfaces
 
-![Esboço do layout das quatro ferramentas](esboco.01.png) (esboço.jpg)
+![Esboço do layout das quatro ferramentas - Versão 1](esboco.jpg)
+
+![Esboço do layout das quatro ferramentas - Versão 2](esboço.01.png)
