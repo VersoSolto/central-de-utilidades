@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f6f8;
+  color: #1f2933;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.cabecalho {
+  background-color: #1b4965;
+  color: #ffffff;
+  padding: 32px 0;
+  text-align: center;
+}
+
+.cabecalho h1 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+main {
+  flex: 1;
+  padding: 32px 0;
+}
+
+.apresentacao {
+  margin-bottom: 24px;
+}
+
+.apresentacao h2 {
+  color: #1b4965;
+  margin-bottom: 8px;
+}
+
+.ferramentas {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.cartao {
+  background-color: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.cartao h3 {
+  color: #1b4965;
+  margin-bottom: 8px;
+}
+
+.rodape {
+  background-color: #e4e7eb;
+  color: #52606d;
+  text-align: center;
+  padding: 16px 0;
+  font-size: 0.9rem;
+}
+
+@media (min-width: 768px) {
+  .ferramentas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
