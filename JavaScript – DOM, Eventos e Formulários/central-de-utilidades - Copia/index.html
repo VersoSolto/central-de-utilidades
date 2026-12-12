@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Central de Utilidades</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container">
+      <h1>Central de Utilidades</h1>
+      <p>Ferramentas práticas para cálculos e organização do dia a dia.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="apresentacao">
+      <h2>Ferramentas Disponíveis</h2>
+      <p>
+        Preencha os campos de cada ferramenta para calcular e visualizar os resultados diretamente na página.
+      </p>
+    </section>
+
+    <section class="ferramentas" aria-label="Ferramentas da Central de Utilidades">
+      <!-- 1. CALCULADORA DE DESCONTOS -->
+      <article class="cartao" id="ferramenta-descontos">
+        <h3>1. Calculadora de Descontos</h3>
+        <p>Calcula o valor economizado e o preço final de um produto após aplicar um desconto.</p>
+
+        <form id="form-desconto" class="formulario" novalidate>
+          <div class="campo">
+            <label for="preco-original">Preço original (R$)</label>
+            <input type="number" id="preco-original" name="precoOriginal" step="0.01" min="0.01" placeholder="Ex.: 200.00" required>
+          </div>
+
+          <div class="campo">
+            <label for="percentual-desconto">Desconto (%)</label>
+            <input type="number" id="percentual-desconto" name="percentualDesconto" step="0.1" min="0" max="100" placeholder="Ex.: 15" required>
+          </div>
+
+          <div class="acoes">
+            <button type="submit" class="btn btn-primario">Calcular</button>
+            <button type="reset" class="btn btn-secundario" id="limpar-desconto">Limpar</button>
+          </div>
+        </form>
+
+        <p id="erro-desconto" class="mensagem-erro" role="alert" aria-live="polite"></p>
+
+        <div id="resultado-desconto" class="resultado" aria-live="polite">
+          <h4>Resultado</h4>
+          <p>Preço original: <strong id="res-preco-original">—</strong></p>
+          <p>Desconto: <strong id="res-percentual-desconto">—</strong></p>
+          <p>Valor economizado: <strong id="res-valor-economizado">—</strong></p>
+          <p class="destaque">Preço final: <strong id="res-preco-final">—</strong></p>
+        </div>
+      </article>
+
+      <!-- 2. CALCULADORA DE PARCELAS -->
+      <article class="cartao" id="ferramenta-parcelas">
+        <h3>2. Calculadora de Parcelas</h3>
+        <p>Determina o valor de cada parcela de uma compra sem juros.</p>
+
+        <form id="form-parcelas" class="formulario" novalidate>
+          <div class="campo">
+            <label for="valor-total-compra">Valor total da compra (R$)</label>
+            <input type="number" id="valor-total-compra" name="valorTotal" step="0.01" min="0.01" placeholder="Ex.: 1200.00" required>
+          </div>
+
+          <div class="campo">
+            <label for="quantidade-parcelas">Quantidade de parcelas</label>
+            <input type="number" id="quantidade-parcelas" name="quantidadeParcelas" step="1" min="1" placeholder="Ex.: 6" required>
+          </div>
+
+          <div class="acoes">
+            <button type="submit" class="btn btn-primario">Calcular</button>
+            <button type="reset" class="btn btn-secundario" id="limpar-parcelas">Limpar</button>
+          </div>
+        </form>
+
+        <p id="erro-parcelas" class="mensagem-erro" role="alert" aria-live="polite"></p>
+
+        <div id="resultado-parcelas" class="resultado" aria-live="polite">
+          <h4>Resultado</h4>
+          <p>Valor total: <strong id="res-valor-total">—</strong></p>
+          <p>Parcelas: <strong id="res-qtd-parcelas">—</strong></p>
+          <p class="destaque">Valor da parcela: <strong id="res-valor-parcela">—</strong></p>
+        </div>
+      </article>
+
+      <!-- 3. SIMULADOR DE INVESTIMENTOS -->
+      <article class="cartao" id="ferramenta-investimentos">
+        <h3>3. Simulador de Investimentos</h3>
+        <p>Simula a evolução do saldo mês a mês com aportes ao final de cada mês.</p>
+
+        <form id="form-investimentos" class="formulario" novalidate>
+          <div class="campo">
+            <label for="valor-inicial">Investimento inicial (R$)</label>
+            <input type="number" id="valor-inicial" name="valorInicial" step="0.01" min="0" placeholder="Ex.: 1000.00" required>
+          </div>
+
+          <div class="campo">
+            <label for="aporte-mensal">Aporte mensal (R$)</label>
+            <input type="number" id="aporte-mensal" name="aporteMensal" step="0.01" min="0" placeholder="Ex.: 200.00" required>
+          </div>
+
+          <div class="campo">
+            <label for="taxa-mensal">Taxa mensal (%)</label>
+            <input type="number" id="taxa-mensal" name="taxaMensal" step="0.01" min="0" placeholder="Ex.: 1.0" required>
+          </div>
+
+          <div class="campo">
+            <label for="periodo-meses">Período (meses)</label>
+            <input type="number" id="periodo-meses" name="periodoMeses" step="1" min="1" placeholder="Ex.: 12" required>
+          </div>
+
+          <div class="acoes">
+            <button type="submit" class="btn btn-primario">Simular</button>
+            <button type="reset" class="btn btn-secundario" id="limpar-investimentos">Limpar</button>
+          </div>
+        </form>
+
+        <p id="erro-investimentos" class="mensagem-erro" role="alert" aria-live="polite"></p>
+
+        <div id="resultado-investimentos" class="resultado" aria-live="polite">
+          <h4>Resultado</h4>
+          <p>Total investido: <strong id="res-total-investido">—</strong></p>
+          <p>Rendimento obtido: <strong id="res-rendimento-obtido">—</strong></p>
+          <p class="destaque">Saldo final: <strong id="res-saldo-final">—</strong></p>
+        </div>
+      </article>
+
+      <!-- 4. DIVISOR DE DESPESAS -->
+      <article class="cartao" id="ferramenta-despesas">
+        <h3>4. Divisor de Despesas</h3>
+        <p>Adicione despesas, remova itens se precisar e divida o total entre os participantes.</p>
+
+        <form id="form-adicionar-despesa" class="formulario" novalidate>
+          <div class="campo">
+            <label for="descricao-despesa">Descrição da despesa</label>
+            <input type="text" id="descricao-despesa" name="descricaoDespesa" maxlength="60" placeholder="Ex.: Almoço, Mercado, Combustível" required>
+          </div>
+
+          <div class="campo">
+            <label for="valor-despesa">Valor da despesa (R$)</label>
+            <input type="number" id="valor-despesa" name="valorDespesa" step="0.01" min="0.01" placeholder="Ex.: 50.00" required>
+          </div>
+
+          <div class="acoes">
+            <button type="submit" class="btn btn-primario">+ Adicionar Despesa</button>
+          </div>
+        </form>
+
+        <p id="erro-despesas" class="mensagem-erro" role="alert" aria-live="polite"></p>
+
+        <div class="lista-despesas-box">
+          <h4>Despesas incluídas</h4>
+          <ul id="lista-despesas" class="lista-despesas">
+            <li class="lista-vazia">Nenhuma despesa adicionada ainda.</li>
+          </ul>
+        </div>
+
+        <form id="form-dividir-despesas" class="formulario formulario-divisao" novalidate>
+          <div class="campo">
+            <label for="quantidade-pessoas">Quantidade de pessoas</label>
+            <input type="number" id="quantidade-pessoas" name="quantidadePessoas" step="1" min="1" value="1" required>
+          </div>
+
+          <div class="acoes">
+            <button type="submit" class="btn btn-primario">Dividir</button>
+            <button type="button" class="btn btn-secundario" id="limpar-despesas">Limpar Tudo</button>
+          </div>
+        </form>
+
+        <div id="resultado-despesas" class="resultado" aria-live="polite">
+          <h4>Resultado</h4>
+          <p>Total das despesas: <strong id="res-total-despesas">R$ 0,00</strong></p>
+          <p>Quantidade de pessoas: <strong id="res-qtd-pessoas">—</strong></p>
+          <p class="destaque">Valor por pessoa: <strong id="res-valor-por-pessoa">—</strong></p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Projeto Integrador – Programação Web I | IF Sudeste MG</p>
+    </div>
+  </footer>
+</body>
+</html>
