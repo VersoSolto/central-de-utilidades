@@ -24,10 +24,10 @@ Aplicação Web desenvolvida na disciplina de **Programação Web I** (Curso Té
 
 ## Captura de Tela (Etapa 3)
 
-![Interface interativa da Central de Utilidades na Etapa 3]Captura de Tela (402).png
+![Interface interativa da Central de Utilidades na Etapa 3](Captura de Tela(402).png)
 
 ## Esboço das Interfaces
 
-![Esboço do layout das quatro ferramentas](esboco.jpg)
+![Esboço do layout das quatro ferramentas](esboco.jpg.jpg)
 
-![Esboço complementar da interface](esboço.01.png)
+![Esboço complementar da interface](esboço.01.png.png)
